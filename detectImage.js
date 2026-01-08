@@ -25,8 +25,8 @@ export async function detectImage(imagePath, filename) {
       gemini: normalizeToBoolean(geminiRaw),
     },
     latency: {
-      openai_ms: openaiLatency,
-      gemini_ms: geminiLatency,
+      openai_s: openaiLatency / 1000,
+      gemini_s: geminiLatency / 1000,
     },
   };
 

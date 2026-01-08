@@ -30,8 +30,8 @@ export async function logToSheet(result) {
     result.filename,
     result.detection.openai,
     result.detection.gemini,
-    result.latency.openai_ms,
-    result.latency.gemini_ms,
+    result.latency.openai_s,
+    result.latency.gemini_s,
   ];
 
   try {
